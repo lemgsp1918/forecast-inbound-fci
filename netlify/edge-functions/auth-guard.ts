@@ -1,15 +1,19 @@
 import { getUser } from '@netlify/identity'
 import type { Config, Context } from '@netlify/edge-functions'
-import { isAllowedEmail } from '../allowed-domain.ts'
 
-// Só entrega as páginas protegidas para usuários autenticados com e-mail @seidor.com.
+const ALLOWED_DOMAIN = /^[^@\s]+@seidor\.com$/i
+
+// Bloqueia todo o site para quem não estiver logado com um e-mail @seidor.com.
 export default async (req: Request, context: Context) => {
   const user = await getUser()
-  if (user && isAllowedEmail(user.email)) return context.next()
-
+  if (user?.email && ALLOWED_DOMAIN.test(user.email)) {
+    const res = await context.next()
+    res.headers.set('Cache-Control', 'private, no-store')
+    return res
+  }
   const url = new URL(req.url)
   const login = new URL('/login', url)
-  if (user) login.searchParams.set('erro', 'dominio')
+  login.searchParams.set('next', url.pathname + url.search)
   return Response.redirect(login, 302)
 }
 
