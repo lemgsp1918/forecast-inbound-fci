@@ -1,0 +1,10 @@
+{
+  "name": "capacity-delivery-forecast-outbound",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@netlify/edge-functions": "^4.0.2",
+    "@netlify/functions": "^6.0.2",
+    "@netlify/identity": "^2.0.0"
+  }
+}
