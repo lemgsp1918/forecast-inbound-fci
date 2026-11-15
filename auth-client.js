@@ -7,7 +7,24 @@ if (!window.supabase?.createClient) {
   throw new Error('vendor/supabase.js não foi carregado.')
 }
 
-export const supabase = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY)
+// A sessão fica só em sessionStorage: some ao fechar a aba ou o navegador, e quem
+// voltar ao portal precisa entrar de novo. Recarregar a página mantém a sessão.
+// Sessões antigas gravadas em localStorage (versão anterior) são apagadas aqui,
+// para não pularem a tela de login.
+try {
+  Object.keys(localStorage)
+    .filter((k) => /^sb-.+-auth-token(-code-verifier)?$/.test(k))
+    .forEach((k) => localStorage.removeItem(k))
+} catch {}
+
+export const supabase = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
+  auth: {
+    storage: window.sessionStorage,
+    persistSession: true,
+    autoRefreshToken: true,
+    detectSessionInUrl: true,
+  },
+})
 
 export async function login(email, password) {
   const { data, error } = await supabase.auth.signInWithPassword({ email, password })
