@@ -220,5 +220,19 @@ else{
  let leaving=false
  lo.onclick=async()=>{leaving=true;try{await logout()}finally{location.replace('./index.html')}}
  supabase.auth.onAuthStateChange(ev=>{if(ev==='SIGNED_OUT'&&!leaving)location.replace('./index.html')})
+ // Logout por inatividade: sem mouse, teclado, toque ou rolagem por IDLE_MIN minutos.
+ // O último uso fica em sessionStorage (vale também após recarregar) e é conferido por relógio,
+ // então funciona mesmo com a aba em segundo plano.
+ const IDLE_MIN=30,KEY='fci-last-activity'
+ const lastSeen=()=>{try{return Number(sessionStorage.getItem(KEY))||0}catch{return 0}}
+ const touch=()=>{try{sessionStorage.setItem(KEY,String(Date.now()))}catch{}}
+ const idleOut=async()=>{if(leaving)return;leaving=true;try{await logout()}catch{}location.replace('./index.html?inativo=1')}
+ if(lastSeen()&&Date.now()-lastSeen()>IDLE_MIN*60000)idleOut();else{
+  touch();let t=0
+  const onAct=()=>{const n=Date.now();if(n-t>5000){t=n;touch()}}
+  ;['pointerdown','pointermove','keydown','scroll','touchstart','wheel'].forEach(e=>addEventListener(e,onAct,{passive:true,capture:true}))
+  const check=()=>{if(Date.now()-lastSeen()>IDLE_MIN*60000)idleOut()}
+  setInterval(check,30000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()})
+ }
 }
 </script></body></html>

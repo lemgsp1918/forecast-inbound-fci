@@ -127,6 +127,7 @@ supabase.auth.onAuthStateChange((event) => {
 
 async function init() {
   setMode('login')
+  if (new URLSearchParams(location.search).get('inativo')) show('Sua sessão foi encerrada por inatividade (30 minutos). Entre novamente.')
 
   try {
     const { data: { session } } = await supabase.auth.getSession()
