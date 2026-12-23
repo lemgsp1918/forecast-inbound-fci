@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-22T21:06:00-03:00",
+ "atualizado_em": "2026-12-23T08:10:49-03:00",
  "demandas": [
   {
    "ID": "40429",
@@ -2324,191 +2324,259 @@
    "Origem": "Calendário de reserva"
   },
   {
-   "Sprint": "V.26.12.2",
+   "Sprint": "Release V.26.12.2 - 14-12 a 24-12",
    "Data início": "14/12/2026",
    "Data fim": "24/12/2026",
    "Roadmap": "Agora",
    "ABAP (h)": "216",
-   "Origem": "Calendário de reserva"
+   "Origem": "Azure DevOps"
   },
   {
-   "Sprint": "V.27.01.1",
+   "Sprint": "Release V.27.01.1 - 04-01 a 15-01",
    "Data início": "04/01/2027",
    "Data fim": "15/01/2027",
    "Roadmap": "Próximo",
    "ABAP (h)": "240",
-   "Origem": "Calendário de reserva"
+   "Origem": "Azure DevOps"
   },
   {
-   "Sprint": "V.27.01.2",
+   "Sprint": "Release V.27.01.2 - 18-01 a 29-01",
    "Data início": "18/01/2027",
    "Data fim": "29/01/2027",
    "Roadmap": "Próximo",
    "ABAP (h)": "240",
-   "Origem": "Calendário de reserva"
+   "Origem": "Azure DevOps"
   },
   {
-   "Sprint": "V.27.02.1",
+   "Sprint": "Release V.27.02.1 - 01-02 a 12-02",
    "Data início": "01/02/2027",
    "Data fim": "12/02/2027",
    "Roadmap": "Próximo",
-   "ABAP (h)": "192",
-   "Origem": "Calendário de reserva"
+   "ABAP (h)": "240",
+   "Origem": "Azure DevOps"
   },
   {
-   "Sprint": "V.27.02.2",
+   "Sprint": "Release V.27.02.2 - 15-02 a 26-02",
    "Data início": "15/02/2027",
    "Data fim": "26/02/2027",
    "Roadmap": "Próximo",
    "ABAP (h)": "240",
-   "Origem": "Calendário de reserva"
+   "Origem": "Azure DevOps"
   },
   {
-   "Sprint": "V.27.03.1",
+   "Sprint": "Release V.27.03.1 - 01-03 a 12-03",
    "Data início": "01/03/2027",
    "Data fim": "12/03/2027",
    "Roadmap": "Próximo",
    "ABAP (h)": "240",
-   "Origem": "Calendário de reserva"
+   "Origem": "Azure DevOps"
   },
   {
-   "Sprint": "V.27.03.2",
+   "Sprint": "Release V.27.03.2 - 15-03 a 25-03",
    "Data início": "15/03/2027",
    "Data fim": "25/03/2027",
    "Roadmap": "Próximo",
    "ABAP (h)": "216",
-   "Origem": "Calendário de reserva"
+   "Origem": "Azure DevOps"
   },
   {
-   "Sprint": "V.27.04.1",
+   "Sprint": "Release V.27.04.1 - 29-03 a 09-04",
    "Data início": "29/03/2027",
    "Data fim": "09/04/2027",
    "Roadmap": "Futuro",
    "ABAP (h)": "240",
-   "Origem": "Calendário de reserva"
+   "Origem": "Azure DevOps"
   },
   {
-   "Sprint": "V.27.04.2",
+   "Sprint": "Release V.27.04.2 - 12-04 a 23-04",
    "Data início": "12/04/2027",
    "Data fim": "23/04/2027",
    "Roadmap": "Futuro",
-   "ABAP (h)": "216",
-   "Origem": "Calendário de reserva"
+   "ABAP (h)": "240",
+   "Origem": "Azure DevOps"
   },
   {
-   "Sprint": "V.27.05.1",
+   "Sprint": "Release V.27.05.1 - 26-04 a 07-05",
    "Data início": "26/04/2027",
    "Data fim": "07/05/2027",
    "Roadmap": "Futuro",
    "ABAP (h)": "240",
-   "Origem": "Calendário de reserva"
+   "Origem": "Azure DevOps"
   },
   {
-   "Sprint": "V.27.05.2",
+   "Sprint": "Release V.27.05.2 - 10-05 a 21-05",
    "Data início": "10/05/2027",
    "Data fim": "21/05/2027",
    "Roadmap": "Futuro",
    "ABAP (h)": "240",
-   "Origem": "Calendário de reserva"
+   "Origem": "Azure DevOps"
   },
   {
-   "Sprint": "V.27.06.1",
+   "Sprint": "Release V.27.06.1 - 24-05 a 04-06",
    "Data início": "24/05/2027",
    "Data fim": "04/06/2027",
    "Roadmap": "Futuro",
-   "ABAP (h)": "216",
-   "Origem": "Calendário de reserva"
+   "ABAP (h)": "240",
+   "Origem": "Azure DevOps"
   },
   {
-   "Sprint": "V.27.06.2",
+   "Sprint": "Release V.27.06.2 - 07-06 a 18-06",
    "Data início": "07/06/2027",
    "Data fim": "18/06/2027",
    "Roadmap": "Futuro",
    "ABAP (h)": "240",
-   "Origem": "Calendário de reserva"
+   "Origem": "Azure DevOps"
   },
   {
-   "Sprint": "V.27.07.1",
+   "Sprint": "Release V.27.07.1 - 21-06 a 02-07",
    "Data início": "21/06/2027",
    "Data fim": "02/07/2027",
    "Roadmap": "Futuro",
    "ABAP (h)": "240",
-   "Origem": "Calendário de reserva"
+   "Origem": "Azure DevOps"
   },
   {
-   "Sprint": "V.27.07.2",
+   "Sprint": "Release V.27.07.2 - 05-07 a 16-07",
    "Data início": "05/07/2027",
    "Data fim": "16/07/2027",
    "Roadmap": "Futuro",
    "ABAP (h)": "240",
-   "Origem": "Calendário de reserva"
+   "Origem": "Azure DevOps"
   },
   {
-   "Sprint": "V.27.07.3",
+   "Sprint": "Release V.27.07.3 - 19-07 a 30-07",
    "Data início": "19/07/2027",
    "Data fim": "30/07/2027",
    "Roadmap": "Futuro",
    "ABAP (h)": "240",
-   "Origem": "Calendário de reserva"
+   "Origem": "Azure DevOps"
   },
   {
-   "Sprint": "V.27.08.1",
+   "Sprint": "Release V.27.08.1 - 02-08 a 13-08",
    "Data início": "02/08/2027",
    "Data fim": "13/08/2027",
    "Roadmap": "Futuro",
    "ABAP (h)": "240",
-   "Origem": "Calendário de reserva"
+   "Origem": "Azure DevOps"
   },
   {
-   "Sprint": "V.27.08.2",
+   "Sprint": "Release V.27.08.2 - 16-08 a 27-08",
    "Data início": "16/08/2027",
    "Data fim": "27/08/2027",
    "Roadmap": "Futuro",
    "ABAP (h)": "240",
-   "Origem": "Calendário de reserva"
+   "Origem": "Azure DevOps"
   },
   {
-   "Sprint": "V.27.09.1",
+   "Sprint": "Release V.27.09.1 - 30-08 a 10-09",
    "Data início": "30/08/2027",
    "Data fim": "10/09/2027",
    "Roadmap": "Futuro",
-   "ABAP (h)": "216",
-   "Origem": "Calendário de reserva"
+   "ABAP (h)": "240",
+   "Origem": "Azure DevOps"
   },
   {
-   "Sprint": "V.27.09.2",
+   "Sprint": "Release V.27.09.2 - 13-09 a 24-09",
    "Data início": "13/09/2027",
    "Data fim": "24/09/2027",
    "Roadmap": "Futuro",
    "ABAP (h)": "240",
-   "Origem": "Calendário de reserva"
+   "Origem": "Azure DevOps"
   },
   {
-   "Sprint": "V.27.10.1",
+   "Sprint": "Release V.27.10.1 - 27-09 a 08-10",
    "Data início": "27/09/2027",
    "Data fim": "08/10/2027",
    "Roadmap": "Futuro",
    "ABAP (h)": "240",
-   "Origem": "Calendário de reserva"
+   "Origem": "Azure DevOps"
   },
   {
-   "Sprint": "V.27.10.2",
+   "Sprint": "Release V.27.10.2 - 11-10 a 22-10",
    "Data início": "11/10/2027",
    "Data fim": "22/10/2027",
    "Roadmap": "Futuro",
-   "ABAP (h)": "216",
-   "Origem": "Calendário de reserva"
+   "ABAP (h)": "240",
+   "Origem": "Azure DevOps"
   },
   {
-   "Sprint": "V.27.11.1",
+   "Sprint": "Release V.27.11.1 - 25-10 a 05-11",
    "Data início": "25/10/2027",
    "Data fim": "05/11/2027",
    "Roadmap": "Futuro",
-   "ABAP (h)": "216",
-   "Origem": "Calendário de reserva"
+   "ABAP (h)": "240",
+   "Origem": "Azure DevOps"
+  },
+  {
+   "Sprint": "Release V.27.11.2 - 08-11 a 19-11",
+   "Data início": "08/11/2027",
+   "Data fim": "19/11/2027",
+   "Roadmap": "Futuro",
+   "ABAP (h)": "240",
+   "Origem": "Azure DevOps"
+  },
+  {
+   "Sprint": "Release V.27.12.1 - 22-11 a 03-12",
+   "Data início": "22/11/2027",
+   "Data fim": "03/12/2027",
+   "Roadmap": "Futuro",
+   "ABAP (h)": "240",
+   "Origem": "Azure DevOps"
+  },
+  {
+   "Sprint": "Release V.27.12.2 - 06-12 a 17-12",
+   "Data início": "06/12/2027",
+   "Data fim": "17/12/2027",
+   "Roadmap": "Futuro",
+   "ABAP (h)": "240",
+   "Origem": "Azure DevOps"
+  },
+  {
+   "Sprint": "Release V.27.12.3 - 20-12 a 31-12",
+   "Data início": "20/12/2027",
+   "Data fim": "31/12/2027",
+   "Roadmap": "Futuro",
+   "ABAP (h)": "240",
+   "Origem": "Azure DevOps"
   }
  ],
- "ausencias": [],
+ "ausencias": [
+  {
+   "Início": "2027-02-08",
+   "Fim": "2027-02-09",
+   "Horas": 24
+  },
+  {
+   "Início": "2027-04-21",
+   "Fim": "2027-04-21",
+   "Horas": 24
+  },
+  {
+   "Início": "2027-05-27",
+   "Fim": "2027-05-27",
+   "Horas": 24
+  },
+  {
+   "Início": "2027-09-07",
+   "Fim": "2027-09-07",
+   "Horas": 24
+  },
+  {
+   "Início": "2027-10-12",
+   "Fim": "2027-10-12",
+   "Horas": 24
+  },
+  {
+   "Início": "2027-11-02",
+   "Fim": "2027-11-02",
+   "Horas": 24
+  },
+  {
+   "Início": "2027-11-15",
+   "Fim": "2027-11-15",
+   "Horas": 24
+  }
+ ],
  "feriados": [
   "2026-12-25",
   "2027-01-01"
