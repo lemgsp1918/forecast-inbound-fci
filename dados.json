@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T08:10:49-03:00",
+ "atualizado_em": "2026-12-27T12:09:37-03:00",
  "demandas": [
   {
    "ID": "40429",
@@ -1707,7 +1707,7 @@
    "Decisão Produto": "Aprovada",
    "Impedimento": "0",
    "Motivo do Impedimento": "",
-   "Closed Date": "22/12/2026",
+   "Closed Date": "23/12/2026",
    "Assigned To": "",
    "Activity": ""
   },
@@ -1878,7 +1878,7 @@
    "Decisão Produto": "Aprovada",
    "Impedimento": "0",
    "Motivo do Impedimento": "",
-   "Closed Date": "22/12/2026",
+   "Closed Date": "23/12/2026",
    "Assigned To": "",
    "Activity": ""
   },
@@ -2095,7 +2095,7 @@
    "ID": "42717",
    "Work Item Type": "Demanda",
    "Title": "PRODUTO_SINB - CH_INTERNO - [Desenvolvimento] Preço na criação da FRS deve levar em consideração o valor bruto \"(GrossAmount / OrderQuantity) * QtdUtilizada\"",
-   "State": "Em Andamento",
+   "State": "Concluído",
    "Area Path": "4TAX-INBOUND-FCI-IVA-PRODUTO\\Backlog",
    "Iteration Path": "4TAX-INBOUND-FCI-IVA-PRODUTO",
    "Parent": "40497",
@@ -2106,7 +2106,7 @@
    "Decisão Produto": "Aprovada",
    "Impedimento": "0",
    "Motivo do Impedimento": "",
-   "Closed Date": "",
+   "Closed Date": "23/12/2026",
    "Assigned To": "",
    "Activity": ""
   },
@@ -2152,7 +2152,7 @@
    "ID": "42736",
    "Work Item Type": "Demanda",
    "Title": "PRODUTO_SINB - CH_INTERNO - [Atualização gCTS] Preço na criação da FRS deve levar em consideração o valor bruto \"(GrossAmount / OrderQuantity) * QtdUtilizada\"",
-   "State": "Em Andamento",
+   "State": "Concluído",
    "Area Path": "4TAX-INBOUND-FCI-IVA-PRODUTO\\Backlog",
    "Iteration Path": "4TAX-INBOUND-FCI-IVA-PRODUTO",
    "Parent": "40497",
@@ -2163,7 +2163,7 @@
    "Decisão Produto": "Aprovada",
    "Impedimento": "0",
    "Motivo do Impedimento": "",
-   "Closed Date": "",
+   "Closed Date": "23/12/2026",
    "Assigned To": "",
    "Activity": ""
   },
@@ -2171,7 +2171,7 @@
    "ID": "42737",
    "Work Item Type": "Demanda",
    "Title": "PRODUTO_SINB - CH_INTERNO - [Testes] Preço na criação da FRS deve levar em consideração o valor bruto \"(GrossAmount / OrderQuantity) * QtdUtilizada\"",
-   "State": "Em Andamento",
+   "State": "Concluído",
    "Area Path": "4TAX-INBOUND-FCI-IVA-PRODUTO\\Backlog",
    "Iteration Path": "4TAX-INBOUND-FCI-IVA-PRODUTO",
    "Parent": "40497",
@@ -2182,7 +2182,7 @@
    "Decisão Produto": "Aprovada",
    "Impedimento": "0",
    "Motivo do Impedimento": "",
-   "Closed Date": "",
+   "Closed Date": "23/12/2026",
    "Assigned To": "",
    "Activity": ""
   },
@@ -2280,6 +2280,177 @@
    "Closed Date": "",
    "Assigned To": "",
    "Activity": ""
+  },
+  {
+   "ID": "42761",
+   "Work Item Type": "Demanda",
+   "Title": "PRODUTO_SINB - CH_INTERNO - [Atualização gCTS] Ajustar a validação dos campos \"Vlr. ISS ret. XML\" e \"Vlr. ISS ret. doc\" para apresentar valores zerados conforme as regras de retenção de ISS dos layouts Orbit e Nacional",
+   "State": "Concluído",
+   "Area Path": "4TAX-INBOUND-FCI-IVA-PRODUTO\\Backlog",
+   "Iteration Path": "4TAX-INBOUND-FCI-IVA-PRODUTO",
+   "Parent": "40497",
+   "Ordem de Planejamento": "1",
+   "Macro ABAP": "8",
+   "Start Date": "23/12/2026",
+   "Cliente": "SEIDOR BRASIL",
+   "Decisão Produto": "Aprovada",
+   "Impedimento": "0",
+   "Motivo do Impedimento": "",
+   "Closed Date": "23/12/2026",
+   "Assigned To": "",
+   "Activity": ""
+  },
+  {
+   "ID": "42762",
+   "Work Item Type": "Demanda",
+   "Title": "PRODUTO_SINB - CH_INTERNO - [Testes] Ajustar a validação dos campos \"Vlr. ISS ret. XML\" e \"Vlr. ISS ret. doc\" para apresentar valores zerados conforme as regras de retenção de ISS dos layouts Orbit e Nacional",
+   "State": "Concluído",
+   "Area Path": "4TAX-INBOUND-FCI-IVA-PRODUTO\\Backlog",
+   "Iteration Path": "4TAX-INBOUND-FCI-IVA-PRODUTO",
+   "Parent": "40497",
+   "Ordem de Planejamento": "1",
+   "Macro ABAP": "1",
+   "Start Date": "23/12/2026",
+   "Cliente": "SEIDOR BRASIL",
+   "Decisão Produto": "Aprovada",
+   "Impedimento": "0",
+   "Motivo do Impedimento": "",
+   "Closed Date": "23/12/2026",
+   "Assigned To": "",
+   "Activity": ""
+  },
+  {
+   "ID": "42763",
+   "Work Item Type": "Demanda",
+   "Title": "PRODUTO_SINB - CH_INTERNO - [Desenvolvimento] Ajustar a validação dos campos \"Vlr. ISS ret. XML\" e \"Vlr. ISS ret. doc\" para apresentar valores zerados conforme as regras de retenção de ISS dos layouts Orbit e Nacional",
+   "State": "Concluído",
+   "Area Path": "4TAX-INBOUND-FCI-IVA-PRODUTO\\Backlog",
+   "Iteration Path": "4TAX-INBOUND-FCI-IVA-PRODUTO",
+   "Parent": "40497",
+   "Ordem de Planejamento": "2",
+   "Macro ABAP": "2",
+   "Start Date": "23/12/2026",
+   "Cliente": "SEIDOR BRASIL",
+   "Decisão Produto": "Aprovada",
+   "Impedimento": "0",
+   "Motivo do Impedimento": "",
+   "Closed Date": "23/12/2026",
+   "Assigned To": "",
+   "Activity": ""
+  },
+  {
+   "ID": "42795",
+   "Work Item Type": "Demanda",
+   "Title": "PRODUTO_SINB - CH_INTERNO - [Desenvolvimento] Incluir na validação writer nova sessão para informações dos itens atribuídos",
+   "State": "Em Andamento",
+   "Area Path": "4TAX-INBOUND-FCI-IVA-PRODUTO\\Backlog",
+   "Iteration Path": "4TAX-INBOUND-FCI-IVA-PRODUTO",
+   "Parent": "41315",
+   "Ordem de Planejamento": "1",
+   "Macro ABAP": "40",
+   "Start Date": "22/12/2026",
+   "Cliente": "SEIDOR BRASIL",
+   "Decisão Produto": "Aprovada",
+   "Impedimento": "0",
+   "Motivo do Impedimento": "",
+   "Closed Date": "",
+   "Assigned To": "",
+   "Activity": ""
+  },
+  {
+   "ID": "42796",
+   "Work Item Type": "Demanda",
+   "Title": "PRODUTO_SINB - CH_INTERNO - [Atualização gCTS] Ajustar automação do cenário de comunicação SAP_COM_0387 para contemplar múltiplos itens",
+   "State": "Em Andamento",
+   "Area Path": "4TAX-INBOUND-FCI-IVA-PRODUTO\\Backlog",
+   "Iteration Path": "4TAX-INBOUND-FCI-IVA-PRODUTO",
+   "Parent": "40497",
+   "Ordem de Planejamento": "1",
+   "Macro ABAP": "8",
+   "Start Date": "23/12/2026",
+   "Cliente": "SEIDOR BRASIL",
+   "Decisão Produto": "Aprovada",
+   "Impedimento": "0",
+   "Motivo do Impedimento": "",
+   "Closed Date": "",
+   "Assigned To": "",
+   "Activity": ""
+  },
+  {
+   "ID": "42797",
+   "Work Item Type": "Demanda",
+   "Title": "PRODUTO_SINB - CH_INTERNO - [Testes] Ajustar automação do cenário de comunicação SAP_COM_0387 para contemplar múltiplos itens",
+   "State": "Em Andamento",
+   "Area Path": "4TAX-INBOUND-FCI-IVA-PRODUTO\\Backlog",
+   "Iteration Path": "4TAX-INBOUND-FCI-IVA-PRODUTO",
+   "Parent": "40497",
+   "Ordem de Planejamento": "1",
+   "Macro ABAP": "2",
+   "Start Date": "23/12/2026",
+   "Cliente": "SEIDOR BRASIL",
+   "Decisão Produto": "Aprovada",
+   "Impedimento": "0",
+   "Motivo do Impedimento": "",
+   "Closed Date": "",
+   "Assigned To": "",
+   "Activity": ""
+  },
+  {
+   "ID": "42798",
+   "Work Item Type": "Demanda",
+   "Title": "PRODUTO_SINB - CH_INTERNO - [Desenvolvimento] Ajustar automação do cenário de comunicação SAP_COM_0387 para contemplar múltiplos itens",
+   "State": "Em Andamento",
+   "Area Path": "4TAX-INBOUND-FCI-IVA-PRODUTO\\Backlog",
+   "Iteration Path": "4TAX-INBOUND-FCI-IVA-PRODUTO",
+   "Parent": "40497",
+   "Ordem de Planejamento": "1",
+   "Macro ABAP": "12",
+   "Start Date": "23/12/2026",
+   "Cliente": "SEIDOR BRASIL",
+   "Decisão Produto": "Aprovada",
+   "Impedimento": "0",
+   "Motivo do Impedimento": "",
+   "Closed Date": "",
+   "Assigned To": "",
+   "Activity": ""
+  },
+  {
+   "ID": "42804",
+   "Work Item Type": "Demanda",
+   "Title": "PRODUTO_SINB - CH_INTERNO - [Atualização gCTS] Incluir na validação writer nova sessão para informações dos itens atribuídos",
+   "State": "Em Andamento",
+   "Area Path": "4TAX-INBOUND-FCI-IVA-PRODUTO\\Backlog",
+   "Iteration Path": "4TAX-INBOUND-FCI-IVA-PRODUTO",
+   "Parent": "41315",
+   "Ordem de Planejamento": "1",
+   "Macro ABAP": "8",
+   "Start Date": "22/12/2026",
+   "Cliente": "SEIDOR BRASIL",
+   "Decisão Produto": "Aprovada",
+   "Impedimento": "0",
+   "Motivo do Impedimento": "",
+   "Closed Date": "",
+   "Assigned To": "",
+   "Activity": ""
+  },
+  {
+   "ID": "42805",
+   "Work Item Type": "Demanda",
+   "Title": "PRODUTO_SINB - CH_INTERNO - [Testes] Incluir na validação writer nova sessão para informações dos itens atribuídos",
+   "State": "Em Andamento",
+   "Area Path": "4TAX-INBOUND-FCI-IVA-PRODUTO\\Backlog",
+   "Iteration Path": "4TAX-INBOUND-FCI-IVA-PRODUTO",
+   "Parent": "41315",
+   "Ordem de Planejamento": "1",
+   "Macro ABAP": "2",
+   "Start Date": "22/12/2026",
+   "Cliente": "SEIDOR BRASIL",
+   "Decisão Produto": "Aprovada",
+   "Impedimento": "0",
+   "Motivo do Impedimento": "",
+   "Closed Date": "",
+   "Assigned To": "",
+   "Activity": ""
   }
  ],
  "calendario": [
@@ -2329,7 +2500,7 @@
    "Data fim": "24/12/2026",
    "Roadmap": "Agora",
    "ABAP (h)": "216",
-   "Origem": "Azure DevOps"
+   "Origem": "Datas do Azure DevOps, capacidade de reserva"
   },
   {
    "Sprint": "Release V.27.01.1 - 04-01 a 15-01",
@@ -2544,37 +2715,37 @@
   {
    "Início": "2027-02-08",
    "Fim": "2027-02-09",
-   "Horas": 24
+   "Horas": 24.0
   },
   {
    "Início": "2027-04-21",
    "Fim": "2027-04-21",
-   "Horas": 24
+   "Horas": 24.0
   },
   {
    "Início": "2027-05-27",
    "Fim": "2027-05-27",
-   "Horas": 24
+   "Horas": 24.0
   },
   {
    "Início": "2027-09-07",
    "Fim": "2027-09-07",
-   "Horas": 24
+   "Horas": 24.0
   },
   {
    "Início": "2027-10-12",
    "Fim": "2027-10-12",
-   "Horas": 24
+   "Horas": 24.0
   },
   {
    "Início": "2027-11-02",
    "Fim": "2027-11-02",
-   "Horas": 24
+   "Horas": 24.0
   },
   {
    "Início": "2027-11-15",
    "Fim": "2027-11-15",
-   "Horas": 24
+   "Horas": 24.0
   }
  ],
  "feriados": [
