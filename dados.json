@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T08:15:00-03:00",
+ "atualizado_em": "2026-12-29T09:15:01-03:00",
  "demandas": [
   {
    "ID": "40429",
@@ -1829,7 +1829,7 @@
    "ID": "42493",
    "Work Item Type": "Demanda",
    "Title": "PRODUTO_SINB - CH_INTERNO - Limpeza dos logs gerados indevidamente por meio da API standard liberada pela SAP para ABAP Cloud (classe CL_BALI_LOG_DB)",
-   "State": "Em Andamento",
+   "State": "Concluído",
    "Area Path": "4TAX-INBOUND-FCI-IVA-PRODUTO\\Backlog",
    "Iteration Path": "4TAX-INBOUND-FCI-IVA-PRODUTO",
    "Parent": "40497",
@@ -1840,7 +1840,7 @@
    "Decisão Produto": "Aprovada",
    "Impedimento": "0",
    "Motivo do Impedimento": "",
-   "Closed Date": "",
+   "Closed Date": "29/12/2026",
    "Assigned To": "",
    "Activity": ""
   },
